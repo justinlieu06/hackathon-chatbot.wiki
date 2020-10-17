@@ -1,4 +1,5 @@
 # Features
+[hackathon doc](https://sites.google.com/mintbean.io/hack-the-chatbots/home?authuser=0)
 ## Greeting
 * Tell users if the creators are open to or looking for work.
 * Choose which one they would like to know: Yuan or Justin.
@@ -15,6 +16,13 @@
   * Email
   * Phone
   * LinkedIn URL
+
+## UX 
+* tutorial and help text
+* test
+
+## Landing page
+
 
 ## Bonus 1: More Questions
 * About me
